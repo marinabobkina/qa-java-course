@@ -7,10 +7,18 @@ package lesson2;
 
 public class FigureReplacement {
     public static void main(String[] args) {
-        figureReplacement();
+        figureReplacement(new int[] {1, 1, 0, 0, 1, 0, 1, 1, 0, 0});
     }
 
-    public static void figureReplacement() {
-
+    public static void figureReplacement(int[] bits) {
+        System.out.print("Результат: [");
+        for (int i = 0; i < bits.length; i++) {
+            if (i > 0) {
+                System.out.print(", ");
+            }
+            int inversed = bits[i] == 1 ? 0: 1;
+            System.out.print(inversed);
+        }
+        System.out.print("]");
     }
 }
